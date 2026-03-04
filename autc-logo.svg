@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="AUTC logo">
+  <rect width="1024" height="1024" fill="#000000"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Stylized A -->
+    <path d="M250 760 L420 260 L590 760"/>
+    <path d="M320 570 H520"/>
+    <!-- C wrapping right side -->
+    <path d="M805 340 C760 285 700 255 640 255 C510 255 420 365 420 512 C420 659 510 769 640 769 C700 769 760 739 805 684"/>
+  </g>
+</svg>
