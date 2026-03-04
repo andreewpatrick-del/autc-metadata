@@ -2,7 +2,7 @@
   "name": "AUTC",
   "symbol": "AUTC",
   "description": "AUTC is a fixed-supply autonomous token on Solana with a hard cap of 25,000,000 and disabled mint authority.",
-  "image": "https://YOUR-DOMAIN/autc-logo-1024.png",
+  "image": "https://cdn.jsdelivr.net/gh/andreewpatrick-del/autc-metadata@main/autc-logo-1024.png",
   "external_url": "https://YOUR-DOMAIN",
   "attributes": [
     { "trait_type": "Chain", "value": "Solana" },
